@@ -19,7 +19,8 @@ into an image attachment, so "show the agent what I see" becomes two clicks and 
   hides when another app is in front.
 - Sits just outside the right edge of the window, or just inside it when the window is
   maximized.
-- Works across multiple monitors, including portrait monitors and negative coordinates. The process is\n  per-monitor DPI aware. It captures at full physical resolution and saves lossless PNG.
+- Works across multiple monitors, including portrait monitors and negative coordinates. The process is
+  per-monitor DPI aware. It captures at full physical resolution and saves lossless PNG.
 - **Esc** or right-click cancels a snip.
 - Right-click the button for **Open Downloads** and **Quit Snip**.
 - Single file, about 400 lines of C#. No installer, no dependencies, no network access, no
